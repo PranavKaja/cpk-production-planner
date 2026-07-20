@@ -4,7 +4,7 @@
 
 **Result:** Replaced a hand-built 39-tab spreadsheet for a central kitchen serving 36 campus locations.
 **Stack:** Vanilla JavaScript, HTML, CSS (no framework, no backend)
-**Live tool:** https://pranavkaja.vercel.app/projects/cpk-production
+**Live tool:** https://pranavkaja.com/projects/cpk-production
 
 ## The problem
 
@@ -40,4 +40,4 @@ python -m http.server 8000
 Sample data is anonymized. Built for the Worcester central production kitchen workflow.
 
 ---
-Part of my [portfolio](https://pranavkaja.vercel.app). Built by Pranav Kaja.
+Part of my [portfolio](https://pranavkaja.com). Built by Pranav Kaja.
